@@ -1,6 +1,6 @@
 * [AirDC++](Home)
 * [Downloads](Downloads)
-  * [Windows](Downloads)
+  * [Windows Vista](Downloads)
   * [Windows XP](Windows XP)
   * [Linux/Other](Linux Other)
 * [Bug Reports](Bug Reports)
