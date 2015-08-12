@@ -6,7 +6,7 @@ It allows you to share files with friends and other people, for example, in the 
 * With people who have a common interest from all over the world
 * Within [Local](https://en.wikipedia.org/wiki/Local_area_network)/[Wide](https://en.wikipedia.org/wiki/Wide_area_network) area networks
 
-AirDC++ is extremely high performance with lots of advanced features. It has been tested to operate smoothly even with millions of shared files or hundreds of terabytes of data. The source code is available for everyone and there is no bundled software or advertisements of any kind.
+AirDC++ is extremely high performance with lots of advanced features. It has been tested to operate smoothly even with millions of shared files or hundreds of terabytes of data. The source code is available for everyone and there is **no** bundled software or advertisements of any kind.
 
 ### Versions:
 * [Fully featured version for Windows operating systems.](https://github.com/airdcpp/airgit/wiki/Downloads)
