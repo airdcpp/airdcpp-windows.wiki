@@ -8,11 +8,11 @@ It allows you to share files with friends and other people, for example, in the 
 
 AirDC++ is extremely high performance with lots of advanced features. It has been tested to operate smoothly even with millions of shared files or hundreds of terabytes of data. The source code is available for everyone and there is no bundled software or advertisements of any kind.
 
-**Versions**
+### Versions
 * Fully featured version for Windows operating systems.
 * [A native text-mode version for Unix-like operating systems.](http://www.airdcpp.net/nano)
 
-**Feature highlights**
+### Feature highlights
 * An easy to use settings wizard for new users.
 * Allows sharing different directories in different hubs (ADC).
 * Real-time monitoring for share changes.
@@ -25,3 +25,32 @@ AirDC++ is extremely high performance with lots of advanced features. It has bee
 * Bandwidth controlling capabilities.
 
 AirDC++ also includes many unique features for people sharing and downloading files in standardized release format (original releases).
+
+### Features for original release users
+**An advanced scanner for missing or extra files and duplicate folder names containing the following features:**
+
+* Finds missing files based on files listed in the SFV file of release.
+* Detects folders containing multiple NFO/SFV files and folders where they are missing.
+* Detects extra files in release folders.
+* Finds duplicate release folders from the share.
+* Can be used to scan the whole share or only for selected folders from the own file list
+* Folders will be scanned automatically when they finish downloading.
+
+**View NFO in the search frame:**
+
+* You are able to choose this context menu option with any search result (file or folder) and the client will get the NFO file belonging to that release and view it in the client.
+
+**SFV checker for own files:**
+* This will perform SFV check for the selected files and folders.
+* SFV checker is available in the finished downloads frame and in an own file list.
+
+**Site search:**
+
+* Available in file lists, search window, download queue and chat.
+* Site search will pick  the title from the release name allowing you to search it from several predefined sites.
+* The list of used sites is fully customizable.
+
+**URL formated release names in chat:**
+
+* Clicking on a release will start a search for the release.
+* Right clicking on a release will show site search options.
