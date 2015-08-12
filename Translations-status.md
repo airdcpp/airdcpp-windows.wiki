@@ -7,12 +7,12 @@ We are using [Transifex](https://www.transifex.com) so you need to get an accoun
 Language |AirDC % |Installer %
 ---------|--------|-----------
 **Danish**|**100**|**100**
-Dutch|100|100
-German|100|100
-Spanish|100|100
-Swedish|100|100
-Finnish|76|100
-Russian|61|100
+**Dutch**|**100**|**100**
+**German**|**100**|**100**
+**Spanish**|**100**|**100**
+**Swedish**|**100**|**100**
+Finnish|76|**100**
+Russian|61|**100**
 Norwegian|54|0
 Polish|53|0
 French|51|0
