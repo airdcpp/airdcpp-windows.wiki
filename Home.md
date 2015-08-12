@@ -24,8 +24,7 @@ AirDC++ is extremely high performance with lots of advanced features. It has bee
 * Support for NMDC and ADC protocols and encrypted transfers on both.
 * Bandwidth controlling capabilities.
 
-_AirDC++ also includes many unique features for people sharing and downloading files in standardized  
-release format (original releases)._
+_AirDC++ also includes many unique features for people sharing and downloading files in standardized  release format (original releases)._
 
 ### Features for original release users
 **An advanced scanner for missing or extra files and duplicate folder names containing the following features:**
