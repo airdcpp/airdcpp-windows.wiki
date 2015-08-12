@@ -1,4 +1,7 @@
-_. Language |_. AirDC % |_. Installer %
-joan | 24 | f
-archie | 29 | m
-bella | 45 | f
+Language |AirDC % |Installer %
+---------|--------|-----------
+Danish|100|100
+Dutch|100|100
+German|100|100
+Spanish|100|100
+Swedish|100|100
