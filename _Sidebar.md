@@ -1,5 +1,5 @@
 * [AirDC++](Home)
 * [Download](Downloads)
   * [Windows XP](Windows XP)
-  * [Linux/Other](Linux-Other)
+  * [Linux/Other](Linux Other)
 * [Bug Reports](Bug Reports)
