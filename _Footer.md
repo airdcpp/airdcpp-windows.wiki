@@ -1,1 +1,1 @@
-[AirDC++](http://www.airdcpp.net)
+[(c) Copyright 2007-2015 Night and maksis](http://www.airdcpp.net)
