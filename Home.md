@@ -9,7 +9,7 @@ It allows you to share files with friends and other people, for example, in the 
 AirDC++ is extremely high performance with lots of advanced features. It has been tested to operate smoothly even with millions of shared files or hundreds of terabytes of data. The source code is available for everyone and there is no bundled software or advertisements of any kind.
 
 ### Versions:
-* Fully featured version for Windows operating systems.
+* [Fully featured version for Windows operating systems.](https://github.com/airdcpp/airgit/wiki/Downloads)
 * [A native text-mode version for Unix-like operating systems.](http://www.airdcpp.net/nano)
 
 ### Feature highlights:
