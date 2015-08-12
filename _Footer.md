@@ -1,1 +1,1 @@
-[(c) Copyright 2007-2015](http://www.airdcpp.net)
+[© AirDC++ 2007-2015](http://www.airdcpp.net)
