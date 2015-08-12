@@ -6,7 +6,7 @@ We are using [Transifex](https://www.transifex.com) so you need to get an accoun
 
 Language |AirDC % |Installer %
 ---------|--------|-----------
-Danish|100|100
+**Danish**|**100**|**100**
 Dutch|100|100
 German|100|100
 Spanish|100|100
