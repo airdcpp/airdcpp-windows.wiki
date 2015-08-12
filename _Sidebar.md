@@ -4,4 +4,4 @@
   * [Windows XP](XP)
   * [Linux/Other](Linux)
 * [Bug Reports](Bug Reports)
-* Translations status
+* [Translations status](Translations status)
