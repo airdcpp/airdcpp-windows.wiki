@@ -1,3 +1,3 @@
 * [AirDC++](Home)
-* [Download](Download)
+* [Download](Downloads)
 * [Bug Reports](Bug Reports)
