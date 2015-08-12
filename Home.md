@@ -1,4 +1,4 @@
-# AirDC++ - the ultimate file sharing client
+## AirDC++ - the ultimate file sharing client
 
 AirDC++ is a modern, easy to use client for [Advanced Direct Connect](http://en.wikipedia.org/wiki/Advanced_Direct_Connect) and [Direct Connect](https://en.wikipedia.org/wiki/Direct_Connect_(protocol)) networks.
 You are able to join "hubs" with other users, and chat, perform searches and browse the share of each user.
