@@ -4,5 +4,7 @@ We are using [Transifex](https://www.transifex.com) so you need to get an accoun
 
 ### [So help us translate AirDC++](https://www.transifex.com/airdcpp/airdcpp)
 
+![Translation statistics for: AirDC++ » en_example.xml](https://www.transifex.com/projects/p/airdcpp/resource/en_examplexml/chart/image_png)
+
 ![test](https://www.transifex.com/projects/p/airdcpp/resource/en_examplexml/chart/image_png)
 
