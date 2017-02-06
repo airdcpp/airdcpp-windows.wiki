@@ -10,7 +10,7 @@ AirDC++ is extremely high performance with lots of advanced features. It has bee
 
 ### Versions:
 * [Fully featured version for Windows operating systems.](https://github.com/airdcpp/airgit/wiki/Downloads)
-* [A native text-mode version for Unix-like operating systems.](http://www.airdcpp.net/nano)
+* [A native version for Unix-like operating systems with a web-based user interface.](https://github.com/airdcpp-web/airdcpp-webclient)
 
 ### Feature highlights:
 * An easy to use settings wizard for new users.
