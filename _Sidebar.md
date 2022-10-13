@@ -1,6 +1,2 @@
-* [AirDC++](Home)
-* [Downloads](Downloads)
-  * [Windows Vista/7/8/8.1/10](Downloads)
-  * [Linux/Other](Linux)
-* [Bug Reports](Bug Reports)
-* [Translations status](Translations status)
+* [Translations status](https://github.com/airdcpp/airdcpp-windows/wiki/Translations-status)
+* [Web server setup](https://github.com/airdcpp/airdcpp-windows/wiki/Web-server)
