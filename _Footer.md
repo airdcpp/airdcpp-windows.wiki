@@ -1,1 +1,1 @@
-[![version](https://img.shields.io/github/release/airdcpp/airgit.svg?label=©%20AirDC%2B%2B%202007-2023&maxAge=3600 "AirDC++")](https://www.airdcpp.net)
+[![version](https://img.shields.io/github/release/airdcpp/airgit.svg?label=©%20AirDC%2B%2B%202007-2024&maxAge=3600 "AirDC++")](https://www.airdcpp.net)
